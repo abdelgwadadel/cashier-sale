@@ -1,0 +1,199 @@
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كاشير — سيستم مطاعم بـ٣٠٠ جنيه في الشهر</title>
+<meta name="description" content="سيستم كاشير للمطاعم والكافيهات: منيو QR لكل طرابيزة، كاشير، طباعة فواتير، مخزون، وتقارير. ٣٠٠ ج.م شهرياً أو ٣٠٠٠ ج.م ملكية كاملة.">
+<meta name="theme-color" content="#1F5E52">
+<meta property="og:title" content="كاشير — سيستم مطاعم بـ٣٠٠ جنيه في الشهر">
+<meta property="og:description" content="منيو QR، كاشير، طباعة فواتير، مخزون وتقارير — ٣٠٠ ج.م شهرياً أو ٣٠٠٠ ج.م ملكية كاملة.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://abdelgwadadel.github.io/cashier-sale/assets/img/hero-orders.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F5E52'/%3E%3Ctext x='32' y='45' font-size='38' font-family='sans-serif' fill='white' text-anchor='middle'%3E%D9%86%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/app.css">
+<style>
+  .lp{max-width:1080px;margin:0 auto;padding:0 20px}
+  .lp-nav{position:sticky;top:0;z-index:30;background:rgba(250,247,242,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .lp-nav-in{max-width:1080px;margin:0 auto;padding:11px 20px;display:flex;align-items:center;gap:12px}
+  .lp-nav .brand-mark{width:36px;height:36px;border-radius:11px;font-size:16px}
+  .lp-nav b{font-size:16px}
+  .lp-nav .sp{margin-inline-start:auto;display:flex;gap:8px;align-items:center}
+  .lp-nav .tel{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
+  .hero{padding:46px 0 10px;text-align:center}
+  .eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand);font-size:12.5px;font-weight:700;
+    padding:6px 14px;border-radius:999px;margin-bottom:16px}
+  .hero h1{font-size:42px;line-height:1.28;letter-spacing:-1px;margin:0 0 14px}
+  .hero h1 span{color:var(--brand)}
+  .hero p{font-size:17px;color:var(--ink2);max-width:600px;margin:0 auto 24px;line-height:1.75}
+  .cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .cta .btn{height:50px;padding:0 26px;font-size:15.5px;border-radius:14px}
+  .cta .hint{font-size:12.5px;color:var(--muted);margin-top:12px;width:100%}
+  .shot{margin:34px auto 0;max-width:940px;border-radius:18px;overflow:hidden;border:1px solid var(--line2);
+    box-shadow:0 26px 54px rgba(29,26,22,.13);background:#fff}
+  .shot img{width:100%;display:block}
+  .shot-mob{display:none;margin:26px auto 0;max-width:250px;border-radius:22px;overflow:hidden;
+    border:1px solid var(--line2);box-shadow:0 20px 40px rgba(29,26,22,.16)}
+  .shot-mob img{width:100%;display:block}
+  section{padding:48px 0}
+  .sec-h{text-align:center;margin-bottom:30px}
+  .sec-h h2{font-size:29px;letter-spacing:-.6px;margin:0}
+  .sec-h p{color:var(--muted);font-size:15px;margin:8px 0 0}
+  .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .f-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 1px 2px rgba(29,26,22,.04)}
+  .f-ic{width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;
+    font-size:19px;font-weight:700;margin-bottom:12px}
+  .f-card h3{font-size:16px;margin:0 0 6px}
+  .f-card p{font-size:13.5px;color:var(--muted);line-height:1.7;margin:0}
+  .prices{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+  .p-card{background:#fff;border:1px solid var(--line2);border-radius:20px;padding:26px 24px;position:relative;
+    box-shadow:0 2px 6px rgba(29,26,22,.05)}
+  .p-card.best{border:2px solid var(--brand);box-shadow:0 14px 34px rgba(31,94,82,.13)}
+  .p-tag{position:absolute;top:-13px;right:24px;background:var(--brand);color:#fff;font-size:11.5px;
+    font-weight:700;padding:5px 12px;border-radius:999px}
+  .p-name{font-size:15px;font-weight:700;color:var(--ink2)}
+  .p-price{display:flex;align-items:baseline;gap:6px;margin:10px 0 4px}
+  .p-price b{font-size:40px;letter-spacing:-1.5px;color:var(--brand);font-variant-numeric:tabular-nums}
+  .p-price span{font-size:14px;color:var(--muted)}
+  .p-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+  .p-list{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:9px}
+  .p-list li{font-size:13.5px;color:var(--ink2);display:flex;gap:8px;align-items:flex-start;line-height:1.6}
+  .p-list li i{color:var(--brand);font-style:normal;font-weight:700;flex:0 0 auto}
+  .p-card .btn{width:100%;height:46px;border-radius:12px;font-size:15px}
+  .p-note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+  .band{background:var(--brand);color:#fff;border-radius:22px;padding:36px;text-align:center}
+  .band h2{font-size:27px;margin:0 0 8px}
+  .band p{opacity:.88;font-size:15px;margin:0 0 20px}
+  .band .btn{background:#fff;color:var(--brand);height:48px;padding:0 24px;border-radius:13px}
+  .band .cred{font-size:12.5px;opacity:.85;margin-top:14px}
+  .band .cred code{background:rgba(255,255,255,.15);padding:3px 8px;border-radius:6px;margin:0 2px}
+  .faq{display:grid;gap:10px;max-width:760px;margin:0 auto}
+  .q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .q b{font-size:14.5px;display:block;margin-bottom:5px}
+  .q p{font-size:13.5px;color:var(--muted);margin:0;line-height:1.7}
+  footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+  @media(max-width:860px){
+    .hero h1{font-size:30px}.hero p{font-size:15.5px}
+    .feat{grid-template-columns:1fr}
+    .prices{grid-template-columns:1fr}
+    .lp-nav .tel{display:none}
+    section{padding:34px 0}
+    .band{padding:26px 18px}
+    .p-price b{font-size:36px}
+    .shot-desk{display:none}.shot-mob{display:block}
+  }
+</style>
+</head>
+<body>
+<div class="lp-nav">
+  <div class="lp-nav-in">
+    <div class="brand-mark">ن</div>
+    <b>كاشير</b>
+    <div class="sp">
+      <span class="tel">واتساب</span>
+      <a class="btn btn-primary btn-sm" href="https://wa.me/201212528029" target="_blank" rel="noopener">اطلب دلوقتي</a>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="lp">
+    <span class="eyebrow">٣٠٠ جنيه في الشهر · مفيش أجهزة تشتريها</span>
+    <h1>كاشير مطعمك كله<br><span>على أي موبايل أو لابتوب</span></h1>
+    <p>منيو QR على الطرابيزة، الكاشير بيستلم الطلب بصوت، الفاتورة بتتطبع، والمخزون بينقص لوحده. عربي بالكامل وشغال من المتصفح.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://wa.me/201212528029" target="_blank" rel="noopener">احجز نسختك</a>
+      <a class="btn" href="https://abdelgwadadel.github.io/cashier/login.html?demo=1">جرّب الديمو مجاناً</a>
+      <div class="hint">التجربة من غير تسجيل ومن غير كارت — نفس السيستم بالظبط اللي هتشتغل عليه.</div>
+    </div>
+    <div class="shot shot-desk"><img src="assets/img/hero-orders.jpg" alt="شاشة الكاشير — طلبات الطرابيزات والدفع"></div>
+    <div class="shot-mob"><img src="assets/img/screen-menu.jpg" alt="منيو الزبون على الموبايل"></div>
+  </div>
+</header>
+
+<section id="features">
+  <div class="lp">
+    <div class="sec-h"><h2>اللي هتحتاجه في شغلك اليومي</h2><p>مش سيستم معقّد — خمس حاجات بس بتخلي المطعم ماشي</p></div>
+    <div class="feat">
+      <div class="f-card"><div class="f-ic">▣</div><h3>منيو QR لكل طرابيزة</h3>
+        <p>تطبع كود لكل طرابيزة، الزبون يفتح المنيو من موبايله ويطلب، والطلب ينزل للكاشير على طول من غير ما حد يروح ويجي.</p></div>
+      <div class="f-card"><div class="f-ic">⌨</div><h3>كاشير سريع</h3>
+        <p>قبول الطلب، تعديل، إلغاء، دفع كاش أو فيزا، وحساب الباقي. كله بضغطة وبدون شاشات معقدة.</p></div>
+      <div class="f-card"><div class="f-ic">⎙</div><h3>طباعة الفواتير</h3>
+        <p>فاتورة ٨٠ مم للعميل، تيكت للمطبخ، وفاتورة A4. تشتغل مع الطابعة الحرارية العادية.</p></div>
+      <div class="f-card"><div class="f-ic">◔</div><h3>مخزون أوتوماتيك</h3>
+        <p>كل صنف ليه كمية، بتنقص لوحدها مع كل طلب. الصنف اللي خلص بيختفي من المنيو بدل ما تبيعه وتعتذر للزبون.</p></div>
+      <div class="f-card"><div class="f-ic">▤</div><h3>تقارير المالك</h3>
+        <p>مبيعات النهاردة والشهر، أفضل الأصناف، ومتوسط الفاتورة — تفتحهم من موبايلك وانت مش في المحل.</p></div>
+      <div class="f-card"><div class="f-ic">♟</div><h3>صلاحيات للموظفين</h3>
+        <p>الكاشير يشوف الطلبات بس. المدير يشوف التقارير. الأرقام والإعدادات عندك انت لوحدك.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="price" style="padding-top:8px">
+  <div class="lp">
+    <div class="sec-h"><h2>السعر</h2><p>سعر واحد واضح — من غير مفاوضات ومن غير رسوم مخفية</p></div>
+    <div class="prices">
+      <div class="p-card best">
+        <span class="p-tag">الأنسب للبداية</span>
+        <div class="p-name">نسخة شهرية</div>
+        <div class="p-price"><b>٣٠٠</b><span>ج.م / شهر</span></div>
+        <div class="p-sub">تشتغل من أول يوم، وتقدر تلغي في أي وقت.</div>
+        <ul class="p-list">
+          <li><i>✓</i><span>السيستم كامل بكل المميزات</span></li>
+          <li><i>✓</i><span>عدد غير محدود من الطلبات والأصناف</span></li>
+          <li><i>✓</i><span>التركيب والإعداد معاك (المطعم والأصناف والأسعار)</span></li>
+          <li><i>✓</i><span>تحديثات ودعم على الواتساب</span></li>
+          <li><i>✓</i><span>نسخة احتياطية من بياناتك</span></li>
+        </ul>
+        <a class="btn btn-primary" href="https://wa.me/201212528029" target="_blank" rel="noopener">ابدأ بالشهري</a>
+        <div class="p-note">مفيش عقد سنوي — الشهر بتمن الشهر.</div>
+      </div>
+      <div class="p-card">
+        <div class="p-name">ملكية كاملة</div>
+        <div class="p-price"><b>٣٠٠٠</b><span>ج.م مرة واحدة</span></div>
+        <div class="p-sub">تدفع مرة واحدة والسيستم بيفضل معاك.</div>
+        <ul class="p-list">
+          <li><i>✓</i><span>كل مميزات النسخة الشهرية</span></li>
+          <li><i>✓</i><span>ملكية دائمة — مفيش اشتراك بعد كده</span></li>
+          <li><i>✓</i><span>دعم وصيانة ٣ شهور بعد التركيب</span></li>
+          <li><i>✓</i><span>نسخة من بياناتك عندك في أي وقت</span></li>
+          <li><i>✓</i><span>تعديلات خاصة بمطعمك (لوجو، ألوان، أسماء)</span></li>
+        </ul>
+        <a class="btn" href="https://wa.me/201212528029" target="_blank" rel="noopener">اشتري الملكية</a>
+        <div class="p-note">الدفع مرة واحدة، والتركيب في نفس اليوم.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="lp">
+    <div class="band">
+      <h2>جرّبه قبل ما تدفع</h2>
+      <p>الديمو فيه مطعم كامل ببيانات شهر — افتحه واعمل طلب من الموبايل وشوفه في الكاشير.</p>
+      <a class="btn" href="https://abdelgwadadel.github.io/cashier/login.html?demo=1">افتح الديمو</a>
+      <div class="cred">دخول الديمو: <code>admin</code> / <code>demo1234</code> — أو منيو الزبون <a href="https://abdelgwadadel.github.io/cashier/menu.html?table=1" style="color:#fff;text-decoration:underline">من هنا</a></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="lp">
+    <div class="sec-h"><h2>أسئلة بتتكرر</h2></div>
+    <div class="faq">
+      <div class="q"><b>محتاج أشتري أجهزة أو شاشات؟</b><p>لأ. أي موبايل أو لابتوب أو تابلت بيفتح المتصفح ويشتغل. لو عندك طابعة حرارية ٨٠ مم هتوصل عليها عادي.</p></div>
+      <div class="q"><b>محتاج إنترنت طول الوقت؟</b><p>الكاشير بيفضل شغال لو النت قطع، والبيانات بتتحفظ على الجهاز. النت محتاجه بس للمنيو والـQR والتقارير من بره المحل.</p></div>
+      <div class="q"><b>بياناتي فين؟</b><p>محفوظة على جهازك انت، ومفيش حد بيشوف أرقامك. وبنعلّمك تعمل نسخة احتياطية بزرار واحد تحتفظ بيها في أي وقت.</p></div>
+      <div class="q"><b>التركيب بياخد قد إيه؟</b><p>نص ساعة: بنحط اسم المطعم واللوجو والأصناف والأسعار، ونطبع كروت الـQR للطرابيزات.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="lp">كاشير — سيستم مطاعم وكافيهات · واتساب <a href="https://wa.me/201212528029" style="color:var(--brand)" dir="ltr">0121 252 8029</a></div>
+</footer>
+</body>
+</html>
